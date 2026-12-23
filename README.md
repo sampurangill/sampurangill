@@ -18,6 +18,8 @@ A Splunk investigation of 330,000+ sample log events: SSH brute-force and succes
 
 [View Project](https://github.com/sampurangill/soc-home-lab-splunk)
 
+---
+
 ### Information Security Management System (ISMS)
 
 A security governance project documenting an ISO/IEC 27001 and NIST-aligned information security management system for a simulated organization.
