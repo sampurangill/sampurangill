@@ -1,6 +1,6 @@
 # Sampuran Gill
 
-**Cybersecurity Graduate | CompTIA Security+ | Security Analysis | Application Security | Log Analysis**
+**Cybersecurity | SOC & Log Analysis | Security+ | Building hands-on labs**
 
 I’m a cybersecurity graduate from the University of Southern California with CompTIA Security+ and hands-on experience across technical support, web security, log analysis, access management, vulnerability assessment, and security documentation.
 
@@ -9,6 +9,14 @@ My work focuses on practical security analysis: reviewing logs, identifying susp
 ---
 
 ## Highlight Projects
+
+### SOC Home Lab: SSH Brute-Force Detection in Splunk
+
+A Splunk investigation of 330,000+ sample log events: SSH brute-force and success-after-failure detections with thresholds chosen from the data's distribution, a dashboard, an analyst-style triage note, and a web-scanning hypothesis I tested and rejected when the data did not support it.
+
+**Skills Demonstrated:** Splunk, SPL, log analysis, detection tuning, incident triage, MITRE ATT&CK
+
+[View Project](https://github.com/sampurangill/soc-home-lab-splunk)
 
 ### Information Security Management System (ISMS)
 
@@ -100,7 +108,7 @@ NIST · ISO/IEC 27001 · CIA Triad · CVSS · ISMS · Secure SDLC Fundamentals
 
 ## Current Focus
 
-- Building stronger hands-on experience in application security and vulnerability analysis
+- Next up: a live-log Splunk lab with a virtual machine I attack myself, using rate-based detections and alerts
 - Improving security investigation and log analysis workflows
 - Developing clearer technical reporting and remediation documentation
 - Continuing to build practical cybersecurity projects that reflect real-world security work
