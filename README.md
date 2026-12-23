@@ -4,14 +4,10 @@
 
 **SOC & Log Analysis · Detection · Penetration Testing**
 
-![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=flat-square)
-
-![Splunk](https://img.shields.io/badge/Splunk-SPL-000000?style=flat-square)
-
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE-ATT%26CK-D32F2F?style=flat-square)
-
-![ISO 27001](https://img.shields.io/badge/ISO%2FIEC-27001-1F6FEB?style=flat-square)
-
+![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=flat-square) *
+![Splunk](https://img.shields.io/badge/Splunk-SPL-000000?style=flat-square) *
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE-ATT%26CK-D32F2F?style=flat-square) *
+![ISO 27001](https://img.shields.io/badge/ISO%2FIEC-27001-1F6FEB?style=flat-square) *
 ![OWASP Top 10](https://img.shields.io/badge/OWASP-Top%2010-6E7681?style=flat-square)
 
 [LinkedIn](https://www.linkedin.com/in/sampuran-gill)
